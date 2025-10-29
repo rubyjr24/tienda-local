@@ -1,0 +1,146 @@
+html, body{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lexend Deca", sans-serif;
+    background-color: #f2f2f2;
+}
+
+header{
+    position: relative;
+    width: 100%;
+    height: 7.5%;
+    box-sizing: border-box;
+    background-color: #212121;
+    color: #f2f2f2;
+    display: flex;
+    align-items: center;
+}
+
+header hr, footer hr{
+    display: none;
+}
+
+header > table > tbody{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header h1{
+    font-size: 3rem;
+    margin: 10px;
+    padding-left: 10px;
+}
+
+header a{
+    position: relative;
+    padding: 6px 12px;
+    transition: background-color .2s ease-in-out;
+    text-decoration: none;
+    color: #f2f2f2;
+    background-color: #212121;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+header a:hover{
+    color: #212121;
+    background-color: #f2f2f2;
+    border: 1px solid #f2f2f2;
+}
+
+header table table td:first-child a{
+    color: #212121;
+    background-color: #f2f2f2;
+    border: 1px solid #f2f2f2;
+}
+
+main{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    table{
+        position: relative;
+        width: 100%;
+        max-width: 1400px;
+    }
+
+    h2{
+        font-size: 3rem;
+    }
+}
+
+main > table > tbody {
+    position: relative;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+main > table > tbody > tr{
+    position: relative;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    box-sizing: border-box;
+    height: 500px;
+}
+
+.product{
+    position: relative;
+    width: 25%;
+    padding: 10px;
+    box-sizing: border-box;
+    box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.75);
+    transition: transform .3s ease;
+    background-color: #fff;
+
+    &:hover{
+        transform: scale(1.02);
+    }
+
+    img{
+        position: relative;
+        max-width: 100%;
+    }
+
+    tr:first-child {
+        td{
+            display: flex;
+            justify-content: center;
+        }
+    }
+}
+
+main > table > tbody > tr:last-child{
+    padding-right: 60px;
+}
+
+.product tbody, .product table{
+    position: relative;
+    height: 100%;
+}
+
+footer{
+    position: relative;
+    width: 100%;
+    height: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #212121;
+    color: #f2f2f2;
+    box-sizing: border-box;
+    margin-top: 50px;
+}

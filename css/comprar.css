@@ -1,0 +1,180 @@
+html, body{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lexend Deca", sans-serif;
+    background-color: #f2f2f2;
+}
+
+*{
+    font-family: "Lexend Deca", sans-serif;
+}
+
+header{
+    position: relative;
+    width: 100%;
+    height: 7.5%;
+    box-sizing: border-box;
+    background-color: #212121;
+    color: #f2f2f2;
+    display: flex;
+    align-items: center;
+}
+
+header hr, footer hr{
+    display: none;
+}
+
+header > table > tbody{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header h1{
+    font-size: 3rem;
+    margin: 10px;
+    padding-left: 10px;
+}
+
+header a{
+    position: relative;
+    padding: 6px 12px;
+    transition: background-color .2s ease-in-out;
+    text-decoration: none;
+    color: #f2f2f2;
+    background-color: #212121;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+header a:hover{
+    color: #212121;
+    background-color: #f2f2f2;
+    border: 1px solid #f2f2f2;
+}
+
+header table table td:nth-child(5) a{
+    color: #212121;
+    background-color: #f2f2f2;
+    border: 1px solid #f2f2f2;
+}
+
+main{
+    position: relative;
+    width: 100%;
+    height: 87.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+footer{
+    position: relative;
+    width: 100%;
+    height: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #212121;
+    color: #f2f2f2;
+    box-sizing: border-box;
+}
+
+
+form, h2{
+    position: relative;
+    width: 40%;
+    max-width: 750px;
+    min-width: 600px;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+h2{
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    box-shadow: 10px 12px 5px 0px rgba(0,0,0,0.75);
+    font-size: 2rem;
+    padding-top: 40px;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40%;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+}
+
+form table, form tbody{
+    width: 100%;
+}
+
+form tbody{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form td:has(label){
+    display: none;
+}
+
+form tr, form td{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+}
+
+form td{
+    width: 100%;
+}
+
+form input[type="text"], form input[type="email"], form textarea {
+    position: relative;
+    width: 80%;
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 5px 0px rgba(0,0,0,0.75);
+    border: 0;
+}
+
+form input[type="text"], form input[type="email"]{
+    height: 50px;
+}
+
+form textarea{
+    height: 8rem;
+}
+
+form tr:last-child{
+    width: 80%;
+}
+
+form input[type="submit"], form input[type="reset"]{
+    position: relative;
+    width: 50%;
+    padding: 10px 0;
+    background-color: #212121;
+    color: #f2f2f2;
+    border: 0;
+    transition: all .3s ease-in-out;
+}
+
+form input[type="submit"]:hover, form input[type="reset"]:hover{
+    background-color: #fff;
+    color: #212121;
+    box-shadow: 2px 2px 5px 0px rgba(0,0,0,0.75);
+}
